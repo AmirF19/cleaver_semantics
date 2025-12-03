@@ -321,19 +321,9 @@ semantic_library = {
 
 You may want to add:
 
-1. **Word Embeddings**: Word2Vec/GloVe vectors (use `gensim` library)
-2. **Part-of-Speech Tags**: Use `spaCy` or `nltk`
-3. **Emotional Valence**: ANEW norms or NRC Emotion Lexicon
-4. **Age of Acquisition**: Kuperman AoA norms
+1. **Emotional Valence**: ANEW norms or NRC Emotion Lexicon
+2. **Age of Acquisition**: Kuperman AoA norms
 
-## Questions?
-
-Contact the project lead for:
-- Access to Llama model for server deployment
-- Additional semantic datasets
-- Integration with text partitioning API
-
----
 
 **Last Updated**: December 3, 2025  
 **Data Version**: v1.0 (806 words)
