@@ -1,0 +1,20 @@
+# Core dependencies for semantic library access
+# Note: Feature generation scripts require additional packages (see scripts/feature_generator.py)
+
+# JSON handling (built-in, but listed for clarity)
+# json - built-in
+
+# Optional: For future database integration
+# sqlalchemy>=2.0.0
+# psycopg2-binary>=2.9.0  # PostgreSQL
+
+# Optional: For NLP processing
+# spacy>=3.7.0
+# nltk>=3.8.0
+# gensim>=4.3.0  # Word embeddings
+
+# Optional: For web API
+# fastapi>=0.104.0
+# pydantic>=2.5.0
+# uvicorn>=0.24.0
+
